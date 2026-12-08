@@ -5,7 +5,7 @@ Every push to `main` deploys the demos it changes (`.github/workflows/deploy.yml
 this repository and runs the `deploy.sh` of each changed folder. It can also be run by hand from the Actions tab.
 
 ## Symfony Docker CI
-[![CircleCI](https://circleci.com/gh/silarhi/symfony-docker-ci.svg?style=svg)](https://circleci.com/gh/silarhi/symfony-docker-ci)
+[![CircleCI](https://circleci.com/gh/silarhi/symfony-docker-ci.svg?style=svg)](https://app.circleci.com/pipelines/github/silarhi/symfony-docker-ci)
 
 A POC of CI with Symfony, Docker & CircleCI.
 
